@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b5d5e">
+<title>Jeju Trip | 맛집 & 카페 후보</title>
+<style>
+:root{--sea:#0b5d5e;--sea2:#16827d;--ink:#17343a;--muted:#667a7d;--paper:#fbfaf6;--line:#dce7e3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+.wrap{width:min(1100px,calc(100% - 28px));margin:auto}a{color:inherit}
+header{padding:64px 0 48px;color:#fff;background:linear-gradient(135deg,#073f43,var(--sea2))}
+.hero{display:grid;grid-template-columns:1.4fr .8fr;gap:28px;align-items:end}
+.pill{display:inline-block;padding:7px 12px;border:1px solid #ffffff66;border-radius:999px;background:#ffffff18;font-weight:700;font-size:14px}
+h1{font-size:clamp(40px,8vw,74px);letter-spacing:-.05em;line-height:1;margin:18px 0 14px}.lead{font-size:clamp(16px,2vw,21px);color:#ffffffdd;margin:0}
+.note{padding:20px;border-radius:22px;background:#ffffff18;border:1px solid #ffffff30}.note p{margin:5px 0}
+nav{position:sticky;top:0;z-index:5;background:#fbfaf6ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow:auto;padding:12px 0}nav a{text-decoration:none;font-weight:800;color:#315b5d;white-space:nowrap;padding:8px 11px;border-radius:999px}nav a:hover{background:#e7f1ed}
+main{padding:42px 0 72px}section{margin-bottom:58px;scroll-margin-top:80px}h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 20px}
+.callout{background:#fff2d7;border:1px solid #efd29a;padding:18px 20px;border-radius:18px;margin-bottom:20px}
+.days,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.day,.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 12px 35px #17484b12}
+.dayhead{padding:20px;color:#fff;background:linear-gradient(135deg,var(--sea),var(--sea2))}.dayhead.orange{background:linear-gradient(135deg,#b86d36,#e7a54c)}.dayhead.gray{background:linear-gradient(135deg,#5a6978,#8ea0a6)}
+.dayhead small{font-weight:800;opacity:.85}.dayhead h3{margin:5px 0 0}.timeline{list-style:none;padding:18px;margin:0}.timeline li{display:grid;grid-template-columns:54px 1fr;gap:10px;padding-bottom:16px}.time{font-size:12px;font-weight:900;color:var(--sea);background:#e9f4f0;border-radius:999px;padding:5px 7px;height:max-content;text-align:center}.timeline b{display:block}.timeline span{font-size:14px;color:var(--muted)}
+.toolbar{display:flex;gap:10px;margin:0 0 18px;flex-wrap:wrap}.toolbar button{border:1px solid #cddbd7;background:#fff;border-radius:999px;padding:9px 13px;font-weight:800;cursor:pointer}.toolbar button.active{background:var(--sea);color:#fff;border-color:var(--sea)}
+.card{padding:19px;display:flex;flex-direction:column;min-height:280px}.icon{font-size:28px}.card h3{margin:8px 0 3px}.meta{font-size:13px;color:var(--muted)}.desc{font-size:14px;color:#3c5759}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:auto 0 15px}.tag{font-size:11px;font-weight:800;background:#eff5f2;color:#516d6f;border-radius:999px;padding:5px 8px}
+.links{display:flex;gap:8px;flex-wrap:wrap}.links a{flex:1;min-width:105px;text-align:center;text-decoration:none;font-size:13px;font-weight:900;border-radius:12px;padding:10px;border:1px solid #cbdcd7}.links a:first-child{background:var(--sea);color:#fff;border-color:var(--sea)}
+footer{background:#123f43;color:#ffffffcc;padding:28px 0}.small{font-size:13px;color:#ffffffaa}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.days,.cards{grid-template-columns:1fr 1fr}}@media(max-width:600px){header{padding:48px 0 38px}.days,.cards{grid-template-columns:1fr}.card{min-height:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap hero"><div><span class="pill">🌿 아기 동반 · 제주신화월드 베이스</span><h1>Jeju Trip</h1><p class="lead">2026. 8. 6–8 · 맛집, 오션뷰 카페, 추천 동선<br>금요일과 토요일은 숙소 조식 후 출발합니다.</p></div><aside class="note"><strong>여행 원칙</strong><p>🚗 숙소 25분 안쪽 우선</p><p>👶 점심 11시대 · 저녁 17:30 전후</p><p>☕ 카페 뒤 낮잠·객실 휴식</p><p>🌧️ 우천 시 오설록·리조트 내부</p></aside></div></header>
+<nav><div class="wrap"><a href="#plan">추천 일정</a><a href="#food">맛집 후보</a><a href="#cafe">카페 후보</a></div></nav>
+<main class="wrap">
+<section id="plan"><h2>3일 추천 일정</h2><p class="sub">식사–카페–낮잠 리듬을 중심으로 구성했습니다.</p><div class="callout"><strong>조식 반영:</strong> 금·토요일 점심은 11:20–11:40쯤 시작하고, 조식을 많이 먹은 날은 메뉴 주문량을 줄이는 편이 좋습니다.</div>
+<div class="days">
+<article class="day"><div class="dayhead"><small>8월 6일 · 목요일</small><h3>도착 & 초근거리</h3></div><ol class="timeline"><li><span class="time">11:30</span><div><b>제주선</b><span>리조트 안 제주 한식 점심</span></div></li><li><span class="time">13:00</span><div><b>체크인 · 낮잠</b><span>첫날 이동 최소화</span></div></li><li><span class="time">15:50</span><div><b>이지고잉</b><span>잔디·정원형 가까운 카페</span></div></li><li><span class="time">17:40</span><div><b>한라원</b><span>숙소 복귀 후 편한 저녁</span></div></li></ol></article>
+<article class="day"><div class="dayhead orange"><small>8월 7일 · 금요일</small><h3>산방산 & 바다</h3></div><ol class="timeline"><li><span class="time">07:30</span><div><b>숙소 조식</b><span>8시 전후 가볍게</span></div></li><li><span class="time">11:20</span><div><b>제주할망밥상</b><span>생선·밥·국 중심 가족식</span></div></li><li><span class="time">12:40</span><div><b>원앤온리</b><span>산방산과 황우치 바다 뷰</span></div></li><li><span class="time">14:10</span><div><b>사계해안 드라이브</b><span>아기 낮잠 후 숙소 복귀</span></div></li><li><span class="time">17:30</span><div><b>풍로</b><span>직원 그릴링 좌석 추천</span></div></li></ol></article>
+<article class="day"><div class="dayhead gray"><small>8월 8일 · 토요일</small><h3>체크아웃 & 사계</h3></div><ol class="timeline"><li><span class="time">07:30</span><div><b>숙소 조식</b><span>짐 정리를 고려해 이른 입장</span></div></li><li><span class="time">10:40</span><div><b>체크아웃</b><span>짐 싣고 산방산 방향</span></div></li><li><span class="time">11:10</span><div><b>번네식당 / 선채향 / 춘심이네</b><span>대기 상황에 따라 선택</span></div></li><li><span class="time">12:40</span><div><b>뷰스트</b><span>실내 전면창 오션뷰</span></div></li><li><span class="time">17:00</span><div><b>양가형제</b><span>늦은 출발일 때만</span></div></li></ol></article>
+</div></section>
+<section id="food"><h2>맛집 후보</h2><p class="sub">버튼을 누르면 외부 정보가 새 창에서 열립니다.</p><div class="toolbar" id="foodFilters"></div><div class="cards" id="foodCards"></div></section>
+<section id="cafe"><h2>카페 후보</h2><p class="sub">바다 뷰와 아기 동반 편의를 함께 고려했습니다.</p><div class="toolbar" id="cafeFilters"></div><div class="cards" id="cafeCards"></div></section>
+</main>
+<footer><div class="wrap"><strong>Jeju Trip · 2026</strong><div class="small">영업시간·휴무·유아의자·예약 정책은 방문 당일 반드시 다시 확인하세요.</div></div></footer>
+<script>
+const places={
+food:[
+["제주선","🍚","리조트 내부","정갈한 제주 한식. 첫날 이동 없이 시작하기 좋음.",["숙소 안","제주 한식","아기 편함"],"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%84%A0%20%EC%A0%9C%EC%A3%BC%EC%8B%A0%ED%99%94%EC%9B%94%EB%93%9C","https://www.shinhwaworld.com/whptss/37686.jhtml"],
+["한라원","🥘","리조트 내부","흑돼지와 한식 메뉴가 다양해 가족 식사에 편함.",["숙소 안","제주 한식","저녁"],"https://map.naver.com/p/search/%ED%95%9C%EB%9D%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%EC%8B%A0%ED%99%94%EC%9B%94%EB%93%9C","https://www.shinhwaworld.com/casualdining/39125.jhtml"],
+["풍로","🥩","리조트 내부","숙성 흑돼지. 직원 그릴링 좌석이 아기 동반에 편함.",["숙소 안","흑돼지","예약 추천"],"https://map.naver.com/p/search/%ED%92%8D%EB%A1%9C%20%EC%A0%9C%EC%A3%BC%EC%8B%A0%ED%99%94%EC%9B%94%EB%93%9C","https://www.shinhwaworld.com/casualdining/37342.jhtml"],
+["화산","🔥","리조트 내부","넓고 접근성이 좋은 흑돼지 대체 후보.",["숙소 안","흑돼지","아기 편함"],"https://map.naver.com/p/search/%ED%99%94%EC%82%B0%20%EC%A0%9C%EC%A3%BC%EC%8B%A0%ED%99%94%EC%9B%94%EB%93%9C","https://www.shinhwaworld.com/casualdining/39122.jhtml"],
+["제주할망밥상 산방산본점","🐟","약 20분","생선구이·갈치·밥·국 중심이라 아기와 나누기 무난.",["제주 한식","생선","아기 편함"],"https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%95%A0%EB%A7%9D%EB%B0%A5%EC%83%81%20%EC%82%B0%EB%B0%A9%EC%82%B0%EB%B3%B8%EC%A0%90","https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%95%A0%EB%A7%9D%EB%B0%A5%EC%83%81+%EC%82%B0%EB%B0%A9%EC%82%B0%EB%B3%B8%EC%A0%90"],
+["번네식당","🍲","약 20–25분","갈치조림 중심. 영업시간이 짧을 수 있어 이른 방문 추천.",["갈치","점심","오픈런"],"https://map.naver.com/p/search/%EB%B2%88%EB%84%A4%EC%8B%9D%EB%8B%B9%20%EC%A0%9C%EC%A3%BC","https://www.diningcode.com/profile.php?rid=vOUx1PPZZaT6"],
+["선채향","🐚","약 20–25분","전복죽·전복칼국수. 부드럽지만 웨이팅 대비 필요.",["전복","아기 편함","웨이팅"],"https://map.naver.com/p/search/%EC%84%A0%EC%B1%84%ED%96%A5%20%EC%A0%9C%EC%A3%BC","https://www.google.com/search?q=%EC%84%A0%EC%B1%84%ED%96%A5+%EC%A0%9C%EC%A3%BC"],
+["춘심이네 본점","🐠","약 20–25분","통갈치구이·갈치조림, 가족 단위 대형 매장.",["갈치","대형 매장","아기 편함"],"https://map.naver.com/p/search/%EC%B6%98%EC%8B%AC%EC%9D%B4%EB%84%A4%20%EB%B3%B8%EC%A0%90","https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012714"],
+["양가형제","🍔","약 10–15분","해산물과 흑돼지가 이어질 때 좋은 수제버거 대안.",["10분대","버거","가벼운 식사"],"https://map.naver.com/p/search/%EC%96%91%EA%B0%80%ED%98%95%EC%A0%9C%20%EC%A0%9C%EC%A3%BC","https://yangbrothersburger.kr/main/location"]
+],
+cafe:[
+["원앤온리","🌊","약 20–25분","앞은 황우치 해변, 뒤는 산방산인 대표 오션뷰 카페.",["오션뷰","산방산","금요일 1순위"],"https://map.naver.com/p/search/%EC%9B%90%EC%95%A4%EC%98%A8%EB%A6%AC%20%EC%A0%9C%EC%A3%BC","https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000008869"],
+["뷰스트","🪟","약 20–25분","사계해안 전면창 대형 베이커리 카페. 우천 시에도 편함.",["오션뷰","실내","토요일 1순위"],"https://map.naver.com/p/search/%EB%B7%B0%EC%8A%A4%ED%8A%B8%20%EC%A0%9C%EC%A3%BC","https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012664"],
+["이지고잉","🌿","약 10–15분","잔디·정원형. 첫날 아기 컨디션을 보며 가볍게 방문.",["10분대","정원","아기 편함"],"https://map.naver.com/p/search/%EC%9D%B4%EC%A7%80%EA%B3%A0%EC%9E%89%20%EC%A0%9C%EC%A3%BC","https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%EA%B3%A0%EC%9E%89+%EC%A0%9C%EC%A3%BC"],
+["오설록 티뮤지엄","🍵","약 5–10분","차밭·실내 전시·카페를 함께 이용하는 초근거리 우천 대안.",["10분 이내","비 오는 날","아기 편함"],"https://map.naver.com/p/search/%EC%98%A4%EC%84%A4%EB%A1%9D%20%ED%8B%B0%EB%AE%A4%EC%A7%80%EC%97%84","https://prd.osulloc.com/kr/ko/store-introduction/jeju-map"],
+["카페루시아 본점","🌅","약 25–30분","박수기정과 바다를 보는 대형 노을 카페.",["오션뷰","노을","조금 멂"],"https://map.naver.com/p/search/%EC%B9%B4%ED%8E%98%EB%A3%A8%EC%8B%9C%EC%95%84%20%EB%B3%B8%EC%A0%90","https://www.google.com/search?q=%EC%B9%B4%ED%8E%98%EB%A3%A8%EC%8B%9C%EC%95%84+%EB%B3%B8%EC%A0%90"],
+["커피스케치","☕","약 20–25분","산방산권의 차분한 바다 뷰 대체 후보.",["오션뷰","산방산","대체 후보"],"https://map.naver.com/p/search/%EC%BB%A4%ED%94%BC%EC%8A%A4%EC%BC%80%EC%B9%98%20%EC%A0%9C%EC%A3%BC","https://www.google.com/search?q=%EC%BB%A4%ED%94%BC%EC%8A%A4%EC%BC%80%EC%B9%98+%EC%A0%9C%EC%A3%BC"]
+]};
+function render(type,filter="전체"){const root=document.getElementById(type+"Cards");const list=places[type].filter(p=>filter==="전체"||p[4].includes(filter));root.innerHTML=list.map(p=>`<article class="card"><div class="icon">${p[1]}</div><h3>${p[0]}</h3><div class="meta">🚗 ${p[2]}</div><p class="desc">${p[3]}</p><div class="tags">${p[4].map(t=>`<span class="tag">${t}</span>`).join("")}</div><div class="links"><a href="${p[5]}" target="_blank" rel="noopener">네이버 지도 ↗</a><a href="${p[6]}" target="_blank" rel="noopener">공식·상세 ↗</a></div></article>`).join("")}
+function filters(type){const all=["전체",...new Set(places[type].flatMap(p=>p[4]))];const root=document.getElementById(type+"Filters");root.innerHTML=all.map((f,i)=>`<button class="${i===0?"active":""}">${f}</button>`).join("");root.querySelectorAll("button").forEach(b=>b.onclick=()=>{root.querySelectorAll("button").forEach(x=>x.classList.remove("active"));b.classList.add("active");render(type,b.textContent)})}
+filters("food");filters("cafe");render("food");render("cafe");
+</script>
+</body>
+</html>
